@@ -6,13 +6,6 @@ It is built as a full AI engineering product rather than a standalone LLM demo: 
 
 > **Important:** TenderScout match scores represent alignment between known company facts and tender requirements. They are **not** predictions of contract award or win probability.
 
-## Project highlights
-
-- **Built:** Ingests public procurement notices from four sources, deduplicates listings, and tracks tender and document revisions.
-- **Stack:** Python, FastAPI, Next.js, TypeScript, PostgreSQL, pgvector, Redis, and Celery.
-- **Engineering:** Compares tender requirements with company evidence and separates matches, unknowns, and blockers. Scores measure fit, not the odds of winning.
-- **Validation:** A [documented CI run](https://github.com/awais-ai-engineer/Tenderscout-Ai/blob/main/docs/task12-report.md) recorded five PostgreSQL/pgvector integration checks passing. Live provider calls and the full worker flow were outside that test.
-
 ## Core capabilities
 
 - **Multi-source tender discovery** with normalized ingestion from:
